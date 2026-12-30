@@ -1,0 +1,36 @@
+== setup.sh with no N ==
+Usage: sudo ./setup.sh N
+exit status: 1
+
+== first run: sudo ./setup.sh 158 ==
+Group sales158 created
+Group hr158 created
+User ali158 created in group sales158
+User sara158 created in group sales158
+User omar158 created in group hr158
+User zara158 created in group hr158
+Folder /srv/sales158 ready
+Folder /srv/hr158 ready
+Folder /srv/backups ready
+
+== second run (must change nothing) ==
+Group sales158 already exists
+Group hr158 already exists
+User ali158 already exists
+User sara158 already exists
+User omar158 already exists
+User zara158 already exists
+Folder /srv/sales158 ready
+Folder /srv/hr158 ready
+Folder /srv/backups ready
+
+== groups of each user ==
+ali158 : ali158 sales158
+sara158 : sara158 sales158
+omar158 : omar158 hr158
+zara158 : zara158 hr158
+
+== folders ==
+drwx------ 2 root root     4096 Dec 31 00:06 /srv/backups
+drwxrws--- 2 root hr158    4096 Dec 31 00:06 /srv/hr158
+drwxrws--- 2 root sales158 4096 Dec 31 00:06 /srv/sales158

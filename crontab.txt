@@ -1,0 +1,2 @@
+30 2 * * * /home/kumail/csc4726-final-2312158/backup.sh sales158
+30 2 * * * /home/kumail/csc4726-final-2312158/backup.sh hr158

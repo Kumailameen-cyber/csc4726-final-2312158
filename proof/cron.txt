@@ -1,0 +1,24 @@
+== is cron running? ==
+active
+enabled
+
+● cron.service - Regular background program processing daemon
+     Loaded: loaded (/usr/lib/systemd/system/cron.service; enabled; preset: enabled)
+     Active: active (running) since Thu 2026-12-31 00:06:30 PKT; 12s ago
+ Invocation: 6f000faf9040442ea512e508b7600781
+       Docs: man:cron(8)
+   Main PID: 140 (cron)
+      Tasks: 1 (limit: 9138)
+     Memory: 500K (peak: 2M)
+        CPU: 24ms
+     CGroup: /system.slice/cron.service
+             └─140 /usr/sbin/cron -f -P
+
+Dec 31 00:06:30 DESKTOP-UG9RKA8 systemd[1]: Started cron.service - Regular background program processing daemon.
+Dec 31 00:06:30 DESKTOP-UG9RKA8 (cron)[140]: cron.service: Referenced but unset environment variable evaluates to an empty string: EXTRA_OPTS
+Dec 31 00:06:30 DESKTOP-UG9RKA8 cron[140]: (CRON) INFO (pidfile fd = 3)
+Dec 31 00:06:30 DESKTOP-UG9RKA8 cron[140]: (CRON) INFO (Running @reboot jobs)
+
+== root's crontab ==
+30 2 * * * /home/kumail/csc4726-final-2312158/backup.sh sales158
+30 2 * * * /home/kumail/csc4726-final-2312158/backup.sh hr158

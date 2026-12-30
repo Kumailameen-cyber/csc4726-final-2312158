@@ -1,0 +1,15 @@
+== run with no team ==
+Usage: sudo ./backup.sh team
+exit status: 1
+
+== run with team nothing ==
+/srv/nothing does not exist
+exit status: 1
+
+== run with sales158 ==
+tar: Removing leading `/' from member names
+Backup saved to /srv/backups/sales158_2026-12-31.tar.gz
+
+== files inside the backup ==
+srv/sales158/
+srv/sales158/target.txt

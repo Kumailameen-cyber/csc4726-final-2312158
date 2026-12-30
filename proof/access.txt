@@ -1,0 +1,6 @@
+== omar158 tries to list /srv/sales158 ==
+ls: cannot open directory '/srv/sales158': Permission denied
+
+== long listing of /srv/sales158 ==
+total 4
+-rw-rw-r-- 1 ali158 sales158 33 Dec 31 00:06 target.txt

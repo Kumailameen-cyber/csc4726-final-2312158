@@ -1,0 +1,10 @@
+== after delete ==
+total 0
+
+== after restore ==
+total 4
+-rw-rw-r-- 1 ali158 sales158 33 Dec 31 00:06 target.txt
+
+== contents of target.txt ==
+sales target 100
+checked by sara
